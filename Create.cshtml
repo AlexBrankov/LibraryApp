@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LibraryApp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="/">LibraryApp</a>
+<a class="text-white" href="/Books">Books</a>
+<a class="text-white" href="/Authors">Authors</a>
+<a class="text-white" href="/Categories">Categories</a>
+<a class="text-white" href="/Home/About">About</a>
+</div>
+</nav>
+<div class="container mt-4">
+@RenderBody()
+</div>
+@RenderSection("Scripts", required:false)
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+using System.ComponentModel.DataAnnotations;
+
+namespace LibraryAppPerfect.Models
+{
+    public class Book
+    {
+        public int Id { get; set; }
+
+        [Required]
+        public string Title { get; set; }
+
+        public string Description { get; set; }
+
+        [Range(1000,2100)]
+        public int PublishedYear { get; set; }
+
+        [Range(0,int.MaxValue)]
+        public int CopiesAvailable { get; set; }
+
+        public int AuthorId { get; set; }
+        public Author? Author { get; set; }
+
+        public int CategoryId { get; set; }
+        public Category? Category { get; set; }
+    }
+}
